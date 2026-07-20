@@ -6,3 +6,6 @@ const students = {
   cohort: "Code Champs",
   passed: true,
 };
+console.log(students.name);
+console.log(students["name"]);
+console.log(students.email);
